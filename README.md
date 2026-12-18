@@ -1,0 +1,36 @@
+# PropertySphere Platform
+
+**Project 13:** Property Listings, Rental Lifecycle & Facility Management Platform  
+**Repository:** https://github.com/Arpita-pixel904/property-sphere-platform
+
+## Overview
+PropertySphere connects property owners, brokers, prospective/active tenants, facility managers, and administrators to manage property listings, inquiries, site visits, applications, leases, rent schedules, deposits, and maintenance requests.
+
+## Tech Stack
+- **Frontend:** Next.js (App Router), TypeScript, Tailwind CSS
+- **Backend:** Node.js, Express.js (ES Modules) *(upcoming in Assessment 02)*
+- **Database:** PostgreSQL *(upcoming in Assessment 03)*
+- **Analytics / AI Service:** Python FastAPI *(upcoming in Assessment 05–06)*
+
+## Progress Tracker
+- [x] **Assessment 01 — Property frontend** (Property search, listing details, owner portal, broker CRM, tenant portal, lease dashboard, maintenance request screens)
+- [ ] **Assessment 02 — Property backend APIs**
+- [ ] **Assessment 03 — Property relational database**
+- [ ] **Assessment 04 — Property authorisation**
+- [ ] **Assessment 05 — Python property analytics**
+- [ ] **Assessment 06 — FastAPI geospatial search**
+- [ ] **Assessment 07 — Rental lifecycle engine**
+- [ ] **Assessment 08 — Property integrations**
+- [ ] **Assessment 09 — Docker property stack**
+- [ ] **Assessment 10 — Git collaboration**
+- [ ] **Assessment 11 — Property CI/CD pipeline**
+- [ ] **Assessment 12 — Property workflow testing**
+- [ ] **Assessment 13 — Property API documentation**
+- [ ] **Assessment 14 — Property deployment**
+- [ ] **Assessment 15 — Property incident simulation**
+
+## Assessment 01 — Setup & Run
+```bash
+cd frontend
+npm install
+npm run dev
