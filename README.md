@@ -18,7 +18,7 @@ PropertySphere connects property owners, brokers, prospective/active tenants, fa
 - [x] **Assessment 03 — Property relational database** (PostgreSQL schema, seed data, foreign key constraints, and `pg` connection pool)
 - [x] **Assessment 04 — Property authorisation** (JWT authentication & RBAC middleware for owner, broker, tenant, and admin roles)
 - [x] **Assessment 05 — Python property analytics** (Occupancy rate, rent per sq.ft, maintenance summary, and pytest suite)
-- [ ] **Assessment 06 — FastAPI geospatial search**
+- [x] **Assessment 06 — FastAPI geospatial search** (Haversine distance nearby property search microservice and pytest tests)
 - [ ] **Assessment 07 — Rental lifecycle engine**
 - [ ] **Assessment 08 — Property integrations**
 - [ ] **Assessment 09 — Docker property stack**
