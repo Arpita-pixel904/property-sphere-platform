@@ -6,6 +6,7 @@ import leasesRouter from "./routes/leases.js";
 import maintenanceRouter from "./routes/maintenance.js";
 import inquiriesRouter from "./routes/inquiries.js";
 import lifecycleRouter from "./routes/lifecycle.js";
+import integrationsRouter from "./routes/integrations.js";
 
 const app = express();
 
@@ -22,6 +23,7 @@ app.use("/api/v1/leases", leasesRouter);
 app.use("/api/v1/maintenance", maintenanceRouter);
 app.use("/api/v1/inquiries", inquiriesRouter);
 app.use("/api/v1/lifecycle", lifecycleRouter);
+app.use("/api/v1/integrations", integrationsRouter);
 
 app.use((_req, res) => {
   res.status(404).json({ error: "ROUTE_NOT_FOUND" });
