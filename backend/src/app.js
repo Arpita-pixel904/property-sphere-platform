@@ -1,5 +1,6 @@
 import express from "express";
 import cors from "cors";
+import authRouter from "./routes/auth.js";
 import propertiesRouter from "./routes/properties.js";
 import leasesRouter from "./routes/leases.js";
 import maintenanceRouter from "./routes/maintenance.js";
@@ -14,6 +15,7 @@ app.get("/api/v1/health", (_req, res) => {
   res.json({ status: "ok", service: "propertysphere-backend", timestamp: new Date().toISOString() });
 });
 
+app.use("/api/v1/auth", authRouter);
 app.use("/api/v1/properties", propertiesRouter);
 app.use("/api/v1/leases", leasesRouter);
 app.use("/api/v1/maintenance", maintenanceRouter);
