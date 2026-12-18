@@ -22,7 +22,7 @@ PropertySphere connects property owners, brokers, prospective/active tenants, fa
 - [x] **Assessment 07 — Rental lifecycle engine** (State machine transitions, prorated rent calculator, deposit settlement API, and unit tests)
 - [x] **Assessment 08 — Property integrations** (Sandbox payment gateway, webhook verification, multi-channel notifications, and tests)
 - [x] **Assessment 09 — Docker property stack** (Dockerfiles for frontend, backend, geo-search, and full `docker-compose.yml` with PostgreSQL)
-- [ ] **Assessment 10 — Git collaboration**
+- [x] **Assessment 10 — Git collaboration** (`CONTRIBUTING.md`, branching/commit guidelines, and `.github/pull_request_template.md`)
 - [ ] **Assessment 11 — Property CI/CD pipeline**
 - [ ] **Assessment 12 — Property workflow testing**
 - [ ] **Assessment 13 — Property API documentation**
