@@ -1,0 +1,139 @@
+openapi: 3.0.3
+info:
+  title: PropertySphere Platform API
+  version: 1.0.0
+  description: REST APIs for property listings, rental lifecycle, leases, maintenance, inquiries, auth, and integrations.
+servers:
+  - url: http://localhost:4000/api/v1
+    description: Local Backend Server
+
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        "200":
+          description: Service is healthy
+
+  /auth/login:
+    post:
+      summary: Authenticate demo user and receive JWT
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                  example: owner@propertysphere.com
+      responses:
+        "200":
+          description: JWT token and user details
+        "401":
+          description: Invalid credentials
+
+  /properties:
+    get:
+      summary: List or filter properties
+      parameters:
+        - in: query
+          name: q
+          schema:
+            type: string
+        - in: query
+          name: status
+          schema:
+            type: string
+            enum: [Available, Occupied, Maintenance]
+      responses:
+        "200":
+          description: List of properties
+    post:
+      summary: Create a new property listing
+      responses:
+        "201":
+          description: Property created
+        "400":
+          description: Validation error
+
+  /leases:
+    get:
+      summary: List leases
+      responses:
+        "200":
+          description: List of leases
+    post:
+      summary: Create a lease and mark property Occupied
+      responses:
+        "201":
+          description: Lease created
+
+  /maintenance:
+    get:
+      summary: List maintenance requests
+      responses:
+        "200":
+          description: List of maintenance tickets
+    post:
+      summary: Create a maintenance request
+      responses:
+        "201":
+          description: Ticket created
+
+  /inquiries:
+    get:
+      summary: List prospect inquiries
+      responses:
+        "200":
+          description: List of inquiries
+    post:
+      summary: Submit a prospect inquiry
+      responses:
+        "201":
+          description: Inquiry created
+
+  /lifecycle/transition:
+    post:
+      summary: Validate rental lifecycle state transition
+      responses:
+        "200":
+          description: Transitioned
+        "409":
+          description: Invalid transition
+
+  /lifecycle/prorated-rent:
+    post:
+      summary: Calculate mid-month prorated rent
+      responses:
+        "200":
+          description: Prorated rent amount
+
+  /lifecycle/deposit-settlement:
+    post:
+      summary: Calculate security deposit refund or balance due
+      responses:
+        "200":
+          description: Settlement breakdown
+
+  /integrations/payments/order:
+    post:
+      summary: Create sandbox rent payment order
+      responses:
+        "201":
+          description: Payment order created
+
+  /integrations/payments/webhook:
+    post:
+      summary: Verify payment webhook
+      responses:
+        "200":
+          description: Webhook verified
+
+  /integrations/notifications/send:
+    post:
+      summary: Send email, sms, or whatsapp notification
+      responses:
+        "201":
+          description: Notification sent
