@@ -1,0 +1,46 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: propertysphere-db
+    environment:
+      POSTGRES_DB: propertysphere
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgrespassword
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./backend/src/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./backend/src/db/seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+
+  backend:
+    build: ./backend
+    container_name: propertysphere-backend
+    ports:
+      - "4000:4000"
+    environment:
+      PORT: 4000
+      NODE_ENV: production
+      DATABASE_URL: postgresql://postgres:postgrespassword@postgres:5432/propertysphere
+      JWT_SECRET: propertysphere-dev-secret-2026
+    depends_on:
+      - postgres
+
+  geo-search:
+    build: ./geo_search_service
+    container_name: propertysphere-geo-search
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build: ./frontend
+    container_name: propertysphere-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: http://localhost:4000
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:

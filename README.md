@@ -21,7 +21,7 @@ PropertySphere connects property owners, brokers, prospective/active tenants, fa
 - [x] **Assessment 06 — FastAPI geospatial search** (Haversine distance nearby property search microservice and pytest tests)
 - [x] **Assessment 07 — Rental lifecycle engine** (State machine transitions, prorated rent calculator, deposit settlement API, and unit tests)
 - [x] **Assessment 08 — Property integrations** (Sandbox payment gateway, webhook verification, multi-channel notifications, and tests)
-- [ ] **Assessment 09 — Docker property stack**
+- [x] **Assessment 09 — Docker property stack** (Dockerfiles for frontend, backend, geo-search, and full `docker-compose.yml` with PostgreSQL)
 - [ ] **Assessment 10 — Git collaboration**
 - [ ] **Assessment 11 — Property CI/CD pipeline**
 - [ ] **Assessment 12 — Property workflow testing**
