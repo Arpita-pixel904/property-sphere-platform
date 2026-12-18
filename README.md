@@ -17,7 +17,7 @@ PropertySphere connects property owners, brokers, prospective/active tenants, fa
 - [x] **Assessment 02 — Property backend APIs** (Express ES Modules REST APIs with Zod validation for properties, leases, maintenance, and inquiries)
 - [x] **Assessment 03 — Property relational database** (PostgreSQL schema, seed data, foreign key constraints, and `pg` connection pool)
 - [x] **Assessment 04 — Property authorisation** (JWT authentication & RBAC middleware for owner, broker, tenant, and admin roles)
-- [ ] **Assessment 05 — Python property analytics**
+- [x] **Assessment 05 — Python property analytics** (Occupancy rate, rent per sq.ft, maintenance summary, and pytest suite)
 - [ ] **Assessment 06 — FastAPI geospatial search**
 - [ ] **Assessment 07 — Rental lifecycle engine**
 - [ ] **Assessment 08 — Property integrations**
