@@ -27,7 +27,7 @@ PropertySphere connects property owners, brokers, prospective/active tenants, fa
 - [x] **Assessment 12 — Property workflow testing** (End-to-end API workflow tests across property, inquiry, lifecycle, lease, maintenance, and payment flows)
 - [x] **Assessment 13 — Property API documentation** (OpenAPI 3.0 spec in `docs/openapi.yaml` and quick-reference endpoint table)
 - [x] **Assessment 14 — Property deployment** (`render.yaml` blueprint, Next.js rewrite proxy for unified Vercel URL, and deployment guide)
-
+- [x] **Assessment 15 — Property incident simulation** (`SEV-1`/`SEV-2`/`SEV-3` simulation endpoint, mitigation playbooks, and tests)
 
 ## Assessment 01 — Setup & Run
 ```bash
