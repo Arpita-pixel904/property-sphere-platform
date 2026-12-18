@@ -23,7 +23,7 @@ PropertySphere connects property owners, brokers, prospective/active tenants, fa
 - [x] **Assessment 08 — Property integrations** (Sandbox payment gateway, webhook verification, multi-channel notifications, and tests)
 - [x] **Assessment 09 — Docker property stack** (Dockerfiles for frontend, backend, geo-search, and full `docker-compose.yml` with PostgreSQL)
 - [x] **Assessment 10 — Git collaboration** (`CONTRIBUTING.md`, branching/commit guidelines, and `.github/pull_request_template.md`)
-- [ ] **Assessment 11 — Property CI/CD pipeline**
+- [x] **Assessment 11 — Property CI/CD pipeline** (GitHub Actions workflow for backend tests, Python pytest suites, and Next.js build)
 - [ ] **Assessment 12 — Property workflow testing**
 - [ ] **Assessment 13 — Property API documentation**
 - [ ] **Assessment 14 — Property deployment**
