@@ -14,7 +14,7 @@ PropertySphere connects property owners, brokers, prospective/active tenants, fa
 
 ## Progress Tracker
 - [x] **Assessment 01 — Property frontend** (Property search, listing details, owner portal, broker CRM, tenant portal, lease dashboard, maintenance request screens)
-- [ ] **Assessment 02 — Property backend APIs**
+- [x] **Assessment 02 — Property backend APIs** (Express ES Modules REST APIs with Zod validation for properties, leases, maintenance, and inquiries)
 - [ ] **Assessment 03 — Property relational database**
 - [ ] **Assessment 04 — Property authorisation**
 - [ ] **Assessment 05 — Python property analytics**

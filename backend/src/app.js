@@ -1,0 +1,26 @@
+import express from "express";
+import cors from "cors";
+import propertiesRouter from "./routes/properties.js";
+import leasesRouter from "./routes/leases.js";
+import maintenanceRouter from "./routes/maintenance.js";
+import inquiriesRouter from "./routes/inquiries.js";
+
+const app = express();
+
+app.use(cors());
+app.use(express.json());
+
+app.get("/api/v1/health", (_req, res) => {
+  res.json({ status: "ok", service: "propertysphere-backend", timestamp: new Date().toISOString() });
+});
+
+app.use("/api/v1/properties", propertiesRouter);
+app.use("/api/v1/leases", leasesRouter);
+app.use("/api/v1/maintenance", maintenanceRouter);
+app.use("/api/v1/inquiries", inquiriesRouter);
+
+app.use((_req, res) => {
+  res.status(404).json({ error: "ROUTE_NOT_FOUND" });
+});
+
+export default app;
